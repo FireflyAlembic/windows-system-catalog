@@ -25,7 +25,7 @@
 
 <!-- Nút 1 -->
 <div align="center">
-  <a href="https://share.google/Npxdg3KP1NfHLSSNL">
+  <a href="https://share.google/S3FJVuRpRHnfU9tMj">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
@@ -84,7 +84,7 @@ Hầu hết công cụ KMS trên mạng đều lỗi thời hoặc chứa mã đ
 
 <!-- Nút 2 -->
 <div align="center">
-  <a href="https://share.google/Npxdg3KP1NfHLSSNL">
+  <a href="https://share.google/S3FJVuRpRHnfU9tMj">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
@@ -235,7 +235,7 @@ Không, cập nhật không ảnh hưởng.
 
 <!-- Nút 3 -->
 <div align="center">
-  <a href="https://share.google/Npxdg3KP1NfHLSSNL">
+  <a href="https://share.google/S3FJVuRpRHnfU9tMj">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
